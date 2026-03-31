@@ -50,7 +50,7 @@ def load_data(n=2):
 
 # ----------- Predict words based on the provided words -----------------------  
 
-n=4
+n=2
 ngram_counts, n_plus_1_gram_counts, vocabulary = load_data(n=n)
 
 # prob_matrix = make_probability_matrix(n_plus_1_gram_counts, vocabulary, k=1.0)
