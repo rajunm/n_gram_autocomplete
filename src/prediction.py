@@ -61,8 +61,8 @@ def suggest_a_word(previous_tokens, n_gram_counts, n_plus1_gram_counts, vocabula
         
     suggestion_dict ={k: v for k, v in sorted(probabilities.items(), key=lambda item: item[1], reverse=True)}
 
-    # Select one of the top 2 suggestions randomly to show to the user
-    suggestion, max_prob =random.choice(list(suggestion_dict.items())[:2])
+    # Select the top suggestion to show to the user
+    suggestion, max_prob =random.choice(list(suggestion_dict.items())[:1])
     print(f"Suggestion: {suggestion}, Probability: {max_prob}")
 
     #print("First and last predictions: ", list(suggestion_dict.items())[0], list(suggestion_dict.items())[-1])
