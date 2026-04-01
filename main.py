@@ -20,6 +20,12 @@ nltk.data.path.append(local_path)
 # ------------ Load Data for creating the vocabulary -------------------------
 @st.cache_resource
 def load_data(n=2):
+    """Load and preprocess the data, and create the n-gram counts and vocabulary for the autocomplete system.
+    Args:
+        n: The 'n' in n-gram, which determines how many previous words to consider for predicting the next word.
+        Returns:
+            Tuple of (n-gram counts, (n+1)-gram counts, vocabulary)
+    """
     # Download the resource to that specific folder
     nltk.download('punkt_tab', download_dir=local_path)
     nltk.download('brown', download_dir=local_path)
